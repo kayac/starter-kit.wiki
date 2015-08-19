@@ -29,6 +29,12 @@ $ gulp deploy # build, lint, test
 $ gulp minify # ※WIP
 ```
 
+### ディレクトリを指定してコンパイル
+`src/sp/` を `dist/sp/` へ吐き出し
+```
+$ npm start -- -sp
+```
+
 ## Sass
 [scss-lib](https://github.com/yuhiisk/scss-lib) を使用しています。
 
