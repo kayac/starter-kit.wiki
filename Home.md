@@ -36,7 +36,7 @@ $ npm start -- -sp
 ```
 
 ## Sass
-[scss-lib](https://github.com/yuhiisk/scss-lib) を使用しています。
+[orange-tabby](https://github.com/yuhiisk/orange-tabby) を使用しています。
 
 ### Compassを使う
 ```
