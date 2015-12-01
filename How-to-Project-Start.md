@@ -1,6 +1,7 @@
 ## How to Start Project
 
-リポジトリ初期化
+Initialize Repository
+
 ```
 git clone https://github.com/kayac/starter-kit.git sample-project
 rm -rf .git
@@ -9,8 +10,8 @@ git add --all
 git commit -am "init"
 ```
 
-リモートにpushする
+Push to remote
 ```
-git remote add master {新規プロジェクトのリポジトリ}
+git remote add master https://github.com/kayac/sample-project.git
 git push origin master
 ```
